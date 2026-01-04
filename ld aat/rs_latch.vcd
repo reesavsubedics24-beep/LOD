@@ -1,0 +1,50 @@
+$date
+	Sun Jan 04 17:12:50 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module testbench $end
+$var wire 1 ! Qbar $end
+$var wire 1 " Q $end
+$var reg 1 # R $end
+$var reg 1 $ S $end
+$scope module uut $end
+$var wire 1 ! Qbar $end
+$var wire 1 # R $end
+$var wire 1 $ S $end
+$var reg 1 " Q $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+0$
+0#
+x"
+x!
+$end
+#20000
+0!
+1"
+1$
+#40000
+0$
+#60000
+1!
+0"
+1#
+#80000
+0#
+#100000
+x!
+x"
+1#
+1$
+#120000
